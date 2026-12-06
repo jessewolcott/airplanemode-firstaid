@@ -1,0 +1,863 @@
+{
+ "_about": "Hand-checked emergency numbers and embassies (platform decision 0030). Every value comes from an official page listed in 'sources', read on 'checked'. 'unchecked' says what is missing or uncertain: the page shows it. Never fill a value from memory; re-check a country when its sources change.",
+ "fcdo": {
+  "phone": "+44 20 7008 5000",
+  "for": "FCDO in London, 24 hours: urgent help for British nationals",
+  "source": "https://www.gov.uk/foreign-travel-advice/canada/getting-help"
+ },
+ "countries": [
+  {
+   "code": "US",
+   "name": "United States",
+   "langs": [
+    "en"
+   ],
+   "numbers": [
+    {
+     "number": "911",
+     "for": "Police, ambulance, fire",
+     "main": true
+    },
+    {
+     "number": "911",
+     "for": "Text to 911 works only in some areas; call if you can",
+     "text": true
+    },
+    {
+     "number": "988",
+     "for": "Suicide & Crisis Lifeline: call or text, 24/7 (Spanish: press 2)"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": null,
+    "uk": {
+     "name": "British Embassy Washington",
+     "address": "3100 Massachusetts Avenue NW, Washington DC 20008",
+     "phone": null,
+     "emergency_phone": "+1 202 588 6500",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-washington"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK USA travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/usa/getting-help"
+    },
+    {
+     "title": "FCC: Text to 911",
+     "url": "https://www.fcc.gov/consumers/guides/what-you-need-know-about-text-911"
+    },
+    {
+     "title": "FCC: 988 Suicide & Crisis Lifeline",
+     "url": "https://www.fcc.gov/988-suicide-and-crisis-lifeline"
+    },
+    {
+     "title": "GOV.UK British Embassy Washington: 24-hour emergency number",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-washington/office/press-enquiries"
+    }
+   ],
+   "unchecked": [
+    "British Embassy Washington: GOV.UK gives +1 202 588 6500 as its 24-hour number for emergencies involving a British national; no separate main number."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "numbers": [
+    {
+     "number": "911",
+     "for": "Police, ambulance, fire",
+     "main": true
+    },
+    {
+     "number": "+1 800 463 4393",
+     "for": "Coastguard: emergencies at sea"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Ottawa",
+     "address": "490 Sussex Drive, Ottawa, Ontario K1N 1G8",
+     "phone": "+1 613 688 5335",
+     "emergency_phone": "+1 613 238 5335",
+     "url": "https://ca.usembassy.gov/contact/"
+    },
+    "uk": {
+     "name": "British High Commission Ottawa",
+     "address": "140 Sussex Drive, Ottawa, Ontario K1N 5A2",
+     "phone": "+1 613 762 6136",
+     "emergency_phone": "+1 416 593 1290",
+     "url": "https://www.gov.uk/world/organisations/british-high-commission-ottawa"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Canada travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/canada/getting-help"
+    },
+    {
+     "title": "U.S. Embassy & Consulates in Canada: Contact us",
+     "url": "https://ca.usembassy.gov/contact/"
+    },
+    {
+     "title": "GOV.UK British High Commission Ottawa: national enquiries",
+     "url": "https://www.gov.uk/world/organisations/british-high-commission-ottawa/office/ottawa-montreal-vancouver-and-national-enquiries"
+    }
+   ],
+   "unchecked": [],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "langs": [
+    "es"
+   ],
+   "numbers": [
+    {
+     "number": "911",
+     "for": "Police, ambulance, fire",
+     "main": true
+    },
+    {
+     "number": "+52 55 5207 4155",
+     "for": "Mexico City tourist police"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Mexico City",
+     "address": "Presa Angostura 225, Col. Irrigación, Miguel Hidalgo, 11500 Ciudad de México",
+     "phone": "+52 55 8526 3111",
+     "emergency_phone": "+52 55 2579 2000",
+     "url": "https://mx.usembassy.gov/contact/"
+    },
+    "uk": {
+     "name": "British Embassy Mexico City",
+     "address": "Torre del Ángel, Paseo de la Reforma 350, 20th floor, Col. Juárez, 06600 Mexico City",
+     "phone": "+52 55 1670 3200",
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-mexico-city"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Mexico travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/getting-help"
+    },
+    {
+     "title": "U.S. Embassy & Consulates in Mexico: Contact us",
+     "url": "https://mx.usembassy.gov/contact/"
+    },
+    {
+     "title": "GOV.UK British Embassy Mexico City",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-mexico-city"
+    },
+    {
+     "title": "GOV.UK prisoner pack Mexico (embassy phone)",
+     "url": "https://www.gov.uk/government/publications/mexico-prisoner-pack/prisoner-pack-mexico"
+    }
+   ],
+   "unchecked": [
+    "British Embassy Mexico City phone comes from a GOV.UK publication (January 2025), not the embassy's own page."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "langs": [
+    "en"
+   ],
+   "numbers": [
+    {
+     "number": "999",
+     "for": "Police, ambulance, fire, coastguard",
+     "main": true
+    },
+    {
+     "number": "112",
+     "for": "The same service as 999",
+     "main": true
+    },
+    {
+     "number": "111",
+     "for": "NHS 111: urgent medical help that isn't life-threatening"
+    },
+    {
+     "number": "18001 111",
+     "for": "NHS 111 by text relay, 24 hours"
+    },
+    {
+     "number": "101",
+     "for": "Police, not an emergency"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy London",
+     "address": "33 Nine Elms Lane, London SW11 7US",
+     "phone": "+44 20 7499 9000",
+     "emergency_phone": "+44 20 7499 9000",
+     "url": "https://uk.usembassy.gov/contact/"
+    },
+    "uk": null
+   },
+   "sources": [
+    {
+     "title": "GOV.UK 999 and 112: the UK's national emergency numbers",
+     "url": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers"
+    },
+    {
+     "title": "NHS: When to use 111",
+     "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/"
+    },
+    {
+     "title": "U.S. Embassy and Consulates in the UK: Contact us",
+     "url": "https://uk.usembassy.gov/contact/"
+    }
+   ],
+   "unchecked": [
+    "101 comes from the US Embassy London's page, not a UK government page."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "langs": [
+    "en"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Ambulance, fire, police",
+     "main": true
+    },
+    {
+     "number": "999",
+     "for": "Ambulance, fire, police (the same as 112)",
+     "main": true
+    },
+    {
+     "number": "+353 1 666 9354",
+     "for": "Tourist SOS: help for tourists who are victims of crime"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Dublin",
+     "address": "42 Elgin Road, Ballsbridge, Dublin 4",
+     "phone": "+353 1 668 8777",
+     "emergency_phone": "+353 1 668 8777 (after hours: ask for the duty officer)",
+     "url": "https://ie.usembassy.gov/contact/"
+    },
+    "uk": {
+     "name": "British Embassy Dublin",
+     "address": "29 Merrion Road, Ballsbridge, Dublin D04 P272",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-dublin"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Ireland travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/ireland/getting-help"
+    },
+    {
+     "title": "U.S. Mission Ireland: Contact us",
+     "url": "https://ie.usembassy.gov/contact/"
+    },
+    {
+     "title": "GOV.UK British Embassy Dublin",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-dublin"
+    }
+   ],
+   "unchecked": [
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "langs": [
+    "fr"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Any emergency",
+     "main": true
+    },
+    {
+     "number": "15",
+     "for": "Ambulance (SAMU)",
+     "main": true
+    },
+    {
+     "number": "17",
+     "for": "Police"
+    },
+    {
+     "number": "18",
+     "for": "Fire"
+    },
+    {
+     "number": "114",
+     "for": "Deaf and hard of hearing: text, chat, video",
+     "text": true
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Paris",
+     "address": "2 avenue Gabriel, 75008 Paris",
+     "phone": "+33 1 43 12 22 22",
+     "emergency_phone": "+33 1 43 12 22 22",
+     "url": "https://fr.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Paris",
+     "address": "35 rue du Faubourg St Honoré, 75383 Paris Cedex 08",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-paris"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK France travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Paris",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-paris"
+    },
+    {
+     "title": "U.S. Embassy & Consulates in France",
+     "url": "https://fr.usembassy.gov/"
+    }
+   ],
+   "unchecked": [
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "langs": [
+    "de"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Ambulance and fire",
+     "main": true
+    },
+    {
+     "number": "110",
+     "for": "Police",
+     "main": true
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Berlin",
+     "address": null,
+     "phone": null,
+     "emergency_phone": "+49 30 8305-0",
+     "url": "https://de.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Berlin",
+     "address": "Wilhelmstraße 70/71, 10117 Berlin",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-berlin"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Germany travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/germany/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Berlin",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-berlin"
+    },
+    {
+     "title": "U.S. Mission Germany",
+     "url": "https://de.usembassy.gov/"
+    }
+   ],
+   "unchecked": [
+    "US Embassy Berlin address: not confirmed on an official page yet.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "langs": [
+    "it"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Police",
+     "main": true
+    },
+    {
+     "number": "118",
+     "for": "Ambulance",
+     "main": true
+    },
+    {
+     "number": "115",
+     "for": "Fire"
+    }
+   ],
+   "notes": [
+    "GOV.UK lists 112 for police, 118 for an ambulance and 115 for fire."
+   ],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Rome",
+     "address": null,
+     "phone": null,
+     "emergency_phone": "+39 06 46741",
+     "url": "https://it.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Rome",
+     "address": "Via XX Settembre 80/a, 00187 Rome",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-rome"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Italy travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/italy/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Rome",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-rome"
+    },
+    {
+     "title": "U.S. Embassy & Consulates in Italy",
+     "url": "https://it.usembassy.gov/"
+    }
+   ],
+   "unchecked": [
+    "US Embassy Rome address: not confirmed on an official page yet.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "langs": [
+    "es"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Any emergency: ambulance, fire, police",
+     "main": true
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Madrid",
+     "address": "Calle de Serrano 75, 28006 Madrid",
+     "phone": "+34 91 587 2200",
+     "emergency_phone": "+34 91 587 2200",
+     "url": "https://es.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Madrid",
+     "address": "Torre Emperador Castellana, Paseo de la Castellana 259D, 28046 Madrid",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-madrid"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Spain travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/spain/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Madrid",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-madrid"
+    },
+    {
+     "title": "U.S. Embassy & Consulate in Spain and Andorra",
+     "url": "https://es.usembassy.gov/"
+    }
+   ],
+   "unchecked": [
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "langs": [
+    "pt"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Any emergency: ambulance, fire, police",
+     "main": true
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Lisbon",
+     "address": null,
+     "phone": null,
+     "emergency_phone": "+351 21 727 3300 (outside office hours also +351 21 094 2000)",
+     "url": "https://pt.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Lisbon",
+     "address": "Rua de São Bernardo 33, 1249-082 Lisbon",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-lisbon"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Portugal travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/portugal/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Lisbon",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-lisbon"
+    },
+    {
+     "title": "U.S. Embassy & Consulate in Portugal",
+     "url": "https://pt.usembassy.gov/"
+    }
+   ],
+   "unchecked": [
+    "US Embassy Lisbon address: not confirmed on an official page yet.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "langs": [
+    "nl"
+   ],
+   "numbers": [
+    {
+     "number": "112",
+     "for": "Ambulance, fire, police",
+     "main": true
+    },
+    {
+     "number": "0900 8844",
+     "for": "Police, not an emergency"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy The Hague",
+     "address": null,
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://nl.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy The Hague",
+     "address": "Lange Voorhout 10, 2514 ED The Hague",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-the-hague"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Netherlands travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/netherlands/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy The Hague",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-the-hague"
+    },
+    {
+     "title": "Politie (Dutch police): Contact",
+     "url": "https://www.politie.nl/en/contact"
+    }
+   ],
+   "unchecked": [
+    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "langs": [
+    "ja"
+   ],
+   "numbers": [
+    {
+     "number": "119",
+     "for": "Ambulance and fire",
+     "main": true
+    },
+    {
+     "number": "110",
+     "for": "Police",
+     "main": true
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Tokyo",
+     "address": null,
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://jp.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Tokyo",
+     "address": "No 1 Ichiban-cho, Chiyoda-ku, Tokyo 102-8381",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-tokyo"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Japan travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/japan/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Tokyo",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-tokyo"
+    }
+   ],
+   "unchecked": [
+    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "langs": [
+    "vi"
+   ],
+   "numbers": [
+    {
+     "number": "115",
+     "for": "Ambulance",
+     "main": true
+    },
+    {
+     "number": "113",
+     "for": "Police",
+     "main": true
+    },
+    {
+     "number": "114",
+     "for": "Fire"
+    },
+    {
+     "number": "112",
+     "for": "National search and rescue"
+    }
+   ],
+   "notes": [
+    "GOV.UK says these numbers are answered in Vietnamese only: ask someone nearby to call, or show them the phrases below."
+   ],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Hanoi",
+     "address": null,
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://vn.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Hanoi",
+     "address": "Central Building, 4th floor, 31 Hai Ba Trung, Cua Nam Ward, Hanoi",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-hanoi"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Vietnam travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Hanoi",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-hanoi"
+    }
+   ],
+   "unchecked": [
+    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "TH",
+   "name": "Thailand",
+   "langs": [
+    "th"
+   ],
+   "numbers": [
+    {
+     "number": "1669",
+     "for": "Ambulance, medical emergency",
+     "main": true
+    },
+    {
+     "number": "191",
+     "for": "Police",
+     "main": true
+    },
+    {
+     "number": "199",
+     "for": "Fire"
+    },
+    {
+     "number": "1155",
+     "for": "Tourist police (English spoken)"
+    },
+    {
+     "number": "1554",
+     "for": "Ambulance and rescue"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Bangkok",
+     "address": null,
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://th.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British Embassy Bangkok",
+     "address": "AIA Sathorn Tower, floor 12A, 11/1 South Sathorn Road, Sathorn, Bangkok 10120",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-embassy-bangkok"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Thailand travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/thailand/getting-help"
+    },
+    {
+     "title": "GOV.UK British Embassy Bangkok",
+     "url": "https://www.gov.uk/world/organisations/british-embassy-bangkok"
+    }
+   ],
+   "unchecked": [
+    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form).",
+    "GOV.UK's pages differ a little: the Getting help page also calls 191 'ambulance, fire, police'; the embassy page lists 1554 for ambulance and rescue."
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "code": "AU",
+   "name": "Australia",
+   "langs": [
+    "en"
+   ],
+   "numbers": [
+    {
+     "number": "000",
+     "for": "Police, fire, ambulance (free from any phone)",
+     "main": true
+    },
+    {
+     "number": "112",
+     "for": "From a mobile, if 000 doesn't get through"
+    },
+    {
+     "number": "106",
+     "for": "TTY only (hearing or speech impairment): not a text-message service"
+    }
+   ],
+   "notes": [],
+   "embassies": {
+    "us": {
+     "name": "U.S. Embassy Canberra",
+     "address": null,
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://au.usembassy.gov/"
+    },
+    "uk": {
+     "name": "British High Commission Canberra",
+     "address": "Commonwealth Avenue, Yarralumla, Canberra ACT 2600",
+     "phone": null,
+     "emergency_phone": null,
+     "url": "https://www.gov.uk/world/organisations/british-high-commission-canberra"
+    }
+   },
+   "sources": [
+    {
+     "title": "GOV.UK Australia travel advice: Getting help",
+     "url": "https://www.gov.uk/foreign-travel-advice/australia/getting-help"
+    },
+    {
+     "title": "GOV.UK British High Commission Canberra",
+     "url": "https://www.gov.uk/world/organisations/british-high-commission-canberra"
+    },
+    {
+     "title": "Queensland Government: Triple Zero (000)",
+     "url": "https://www.qld.gov.au/emergency/emergencies-services/assistance/triple-000"
+    }
+   ],
+   "unchecked": [
+    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
+    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+   ],
+   "checked": "2026-12-05"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# AirplaneMode app manifest. See the platform repo: docs/app-contract.md
+id: firstaid
+name: First aid
+description: Emergency numbers, embassies and phrases for the country you're in, checked by hand, plus WikiMed to read offline. No model.
+image: ghcr.io/jessewolcott/airplanemode-firstaid
+port: 8000
+path: /firstaid/
+memory: 128m          # ~65 MB (RssAnon) in dev with WikiMed open after a search and a few articles
+volumes:
+  /data: WikiMed (ZIM file in /data/zim, ~175 MB for the short English edition)
+needs:
+  llm: none           # on purpose: safety content is never generated
+env:
+  ZIM_URL: ZIM file(s) to download while online, space-separated. Default is WikiMed's short (introductions-only) English edition; the nopic edition (~1 GB) has whole articles. Empty = never download.
+  ZIM_SHA256: Expected SHA-256 of ZIM_URL (optional; pinned for the default, else Kiwix's .sha256 file is used).
+  ADMIN_URL: The platform's admin service (http://admin:8000) for GET /api/where, the country of the box's public IP. Empty = guess from the phone's time zone only.
+  CLUSTER_CACHE_MB: libzim's decompressed-cluster cache (default 8).

@@ -1,0 +1,21 @@
+# Standalone development: First aid without the rest of AirplaneMode.
+#   docker compose up -d --build      ->  http://localhost:8776
+# The first start downloads WikiMed's short English edition (~175 MB) into the firstaid-data
+# volume. Standalone there's no admin service, so the country comes from the phone's time zone.
+# On the box, First aid runs from the airplanemode platform repo at /firstaid/.
+
+name: firstaid-dev
+
+services:
+  firstaid:
+    build: .
+    environment:
+      ADMIN_URL: ""
+    volumes:
+      - firstaid-data:/data
+    ports:
+      - "${PORT:-8776}:8000"
+    mem_limit: 128m
+
+volumes:
+  firstaid-data:

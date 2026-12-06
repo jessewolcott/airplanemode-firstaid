@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>First aid</title>
+<link rel="icon" href="static/icon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #0d0f12; --panel: #14171c; --panel2: #1a1e24; --line: #252a32; --line2: #333a44;
+    --ink: #e4dfd3; --dim: #8f8c84; --accent: #ff6b5e; --accent2: #ff8f84; --ok: #7cc79a; --warn: #e8b84a;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--sans); }
+  a { color: var(--accent2); }
+  button, select, input { font: inherit; color: inherit; }
+  .wrap { max-width: 40rem; margin: 0 auto; padding: 0 16px calc(32px + env(safe-area-inset-bottom)); }
+
+  header { position: sticky; top: 0; z-index: 5; background: rgba(13, 15, 18, .95); border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(6px); padding-top: env(safe-area-inset-top); }
+  header .in { max-width: 40rem; margin: 0 auto; display: flex; align-items: center; gap: 10px;
+    padding: 8px max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left)); }
+  header h1 { flex: 1; margin: 0; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; }
+  header h1 a { color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  header h1 svg { color: var(--accent); }
+  /* the AirplaneMode home button (platform app contract item 10) */
+  a.am-home { flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
+    color: var(--dim); background: var(--panel); border: 1px solid var(--line); text-decoration: none; transition: color .15s, border-color .15s; }
+  a.am-home:hover { color: var(--accent); border-color: var(--dim); }
+  a.am-home:focus-visible, button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { a.am-home { transition: none; } }
+
+  section { margin-top: 22px; }
+  h2 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: 0 0 10px; font-weight: 600; }
+
+  .where { margin-top: 16px; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+  .where .country { font-size: 1.6rem; font-weight: 700; line-height: 1.2; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .where .flag { font-size: 1.6rem; }
+  .where .why { color: var(--dim); font-size: .9rem; margin-top: 4px; }
+  .where .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 6px 14px; border-radius: 10px;
+    background: var(--panel2); border: 1px solid var(--line2); color: var(--ink); cursor: pointer; text-decoration: none; font-size: .92rem; }
+  .btn:hover { border-color: var(--dim); }
+  .btn.alt { border-color: var(--accent); color: var(--accent2); }
+  select { width: 100%; min-height: 44px; padding: 8px 10px; background: var(--panel2); border: 1px solid var(--line2); border-radius: 10px; margin-top: 10px; }
+
+  .calls { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  a.call { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 14px; text-decoration: none;
+    background: #3a1714; border: 1px solid #6e2a24; color: var(--ink); min-height: 84px; }
+  a.call b { font-size: 2.1rem; line-height: 1.1; color: #fff; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+  a.call span { font-size: .9rem; color: #f0c9c4; }
+  a.call:hover { border-color: var(--accent); }
+  .note { margin: 10px 0 0; padding: 10px 12px; border-left: 3px solid var(--warn); background: #221e12; border-radius: 0 10px 10px 0; font-size: .92rem; }
+  ul.list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  ul.list li { display: flex; gap: 12px; align-items: baseline; padding: 10px 14px; border-top: 1px solid var(--line); background: var(--panel); }
+  ul.list li:first-child { border-top: 0; }
+  ul.list a.num { flex: none; font: 600 1.05rem var(--mono); color: var(--accent2); text-decoration: none; min-width: 5.5em; }
+  ul.list span { color: var(--ink); font-size: .92rem; }
+
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .chip { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line2); background: var(--panel); cursor: pointer; font-size: .88rem; min-height: 36px; }
+  .chip[aria-pressed="true"] { border-color: var(--accent); color: #fff; background: #3a1714; }
+  ul.phrases { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  ul.phrases button { width: 100%; text-align: left; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); cursor: pointer; }
+  ul.phrases button:hover { border-color: var(--dim); }
+  ul.phrases .local { display: block; font-size: 1.12rem; font-weight: 600; }
+  ul.phrases .en { display: block; font-size: .85rem; color: var(--dim); }
+  .small { color: var(--dim); font-size: .82rem; margin-top: 8px; }
+
+  .embassies { display: grid; gap: 10px; }
+  .emb { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); }
+  .emb h3 { margin: 0 0 4px; font-size: 1rem; }
+  .emb .who { font-size: .78rem; color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
+  .emb p { margin: 4px 0; font-size: .92rem; }
+  .emb .missing { color: var(--warn); font-size: .85rem; }
+
+  form.search { display: flex; gap: 8px; }
+  form.search input { flex: 1; min-width: 0; min-height: 44px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line2); background: var(--panel); }
+  .topics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .topics a { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line2); background: var(--panel); color: var(--ink); text-decoration: none; font-size: .88rem; }
+  .topics a:hover { border-color: var(--accent); }
+  ol.results { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  ol.results a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  ol.results p { margin: 2px 0 0; color: var(--dim); font-size: .88rem; }
+  ol.results b { color: var(--ink); }
+
+  footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--dim); font-size: .82rem; }
+  footer ul { padding-left: 1.2em; margin: 6px 0; }
+  footer details { margin-top: 10px; }
+  footer summary { cursor: pointer; }
+
+  /* "show someone": one phrase, as big as it fits */
+  #show { position: fixed; inset: 0; z-index: 20; background: #fff; color: #111; display: none; flex-direction: column;
+    justify-content: center; padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom)); text-align: center; }
+  #show.on { display: flex; }
+  body:has(#show.on) { overflow: hidden; }
+  #show .local { font-size: clamp(2rem, 9vw, 4.5rem); font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+  #show .say { margin-top: 14px; font-size: 1.2rem; color: #444; }
+  #show .en { margin-top: 18px; font-size: 1rem; color: #666; }
+  #show button { position: absolute; top: max(14px, env(safe-area-inset-top)); left: 14px; min-height: 44px; padding: 8px 16px;
+    border-radius: 10px; border: 1px solid #bbb; background: #f2f2f2; color: #111; cursor: pointer; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1><a href="./" title="First aid start"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>First aid</a></h1>
+  <a class="am-home" href="../" aria-label="AirplaneMode home" title="AirplaneMode home">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none"
+         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/>
+    </svg>
+  </a>
+</div></header>
+
+<main class="wrap">
+  <div class="where" id="where" aria-live="polite">
+    <div class="country"><span class="flag" id="flag"></span><span id="cname">Finding where you are…</span></div>
+    <div class="why" id="why"></div>
+    <div class="row">
+      <button class="btn" id="changeBtn" type="button" aria-expanded="false" aria-controls="picker">Change country</button>
+      <button class="btn alt" id="otherBtn" type="button" hidden></button>
+      <button class="btn" id="resetBtn" type="button" hidden>Use the guess</button>
+    </div>
+    <select id="picker" hidden aria-label="Country"></select>
+  </div>
+
+  <section id="numbersSec" hidden>
+    <h2>Emergency numbers</h2>
+    <div class="calls" id="calls"></div>
+    <div id="notes"></div>
+    <ul class="list" id="more" style="margin-top:10px"></ul>
+  </section>
+
+  <section id="unknownSec" hidden>
+    <h2>Emergency numbers</h2>
+    <p class="note" id="unknownText"></p>
+  </section>
+
+  <section id="phrasesSec" hidden>
+    <h2>Show someone</h2>
+    <div class="chips" id="langs"></div>
+    <ul class="phrases" id="phrases"></ul>
+    <p class="small">Tap a phrase to show it full screen. Machine-translated, not yet checked by a native speaker.</p>
+  </section>
+
+  <section id="embSec" hidden>
+    <h2>Embassies</h2>
+    <div class="embassies" id="embassies"></div>
+  </section>
+
+  <section id="search">
+    <h2>Medical reference (WikiMed)</h2>
+    <form class="search" id="searchForm" role="search">
+      <input id="q" name="q" type="search" placeholder="Search WikiMed: burns, rabies, malaria…" aria-label="Search WikiMed" autocomplete="off">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="topics" id="topics"></div>
+    <p class="small" id="libState"></p>
+    <ol class="results" id="results"></ol>
+  </section>
+
+  <footer>
+    <p><b>Not medical advice.</b> In an emergency, call the local number first. WikiMed is Wikipedia's medical articles, for reading, not for diagnosis.</p>
+    <div id="sources"></div>
+  </footer>
+</main>
+
+<div id="show" role="dialog" aria-modal="true" aria-label="Phrase to show">
+  <button type="button" id="showClose">Close</button>
+  <div class="local" id="showLocal"></div>
+  <div class="say" id="showSay"></div>
+  <div class="en" id="showEn"></div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const KEY = "firstaid.country";
+// EU law makes 112 work in every member state (shown for countries without a checked page)
+const EU = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(" "));
+let guessed = null, current = null, all = [], data = null, lang = null;
+
+const flag = code => code ? String.fromCodePoint(...[...code].map(c => 0x1F1A5 + c.charCodeAt(0))) : "";
+const tel = n => "tel:" + n.replace(/[^\d+]/g, "");
+async function get(url) { const r = await fetch(url); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText); return r.json(); }
+function ago(s) { return s < 5400 ? `${Math.max(1, Math.round(s / 60))} min ago` : s < 129600 ? `${Math.round(s / 3600)} hours ago` : `${Math.round(s / 86400)} days ago`; }
+
+function whyText(g) {
+  const tzName = g.tz ? ` (${g.tz.replace(/_/g, " ")})` : "";
+  switch (g.reason) {
+    case "both": return `From your phone's time zone${tzName} and the box's internet connection.`;
+    case "tz": return g.other ? `From your phone's time zone${tzName}. The box's internet connection says ${g.other.name}: that can be wrong on planes, through a VPN or on some hotel networks.`
+                              : `From your phone's time zone${tzName}.`;
+    case "ip": return "From the box's internet connection (your phone's time zone doesn't say which country).";
+    case "ip_old": return `From the box's internet connection, ${ago(g.ip.age_s)}. If you've travelled since, change it.`;
+    default: return "";
+  }
+}
+
+function renderWhere() {
+  const saved = localStorage.getItem(KEY);
+  const c = current;
+  $("#flag").textContent = c ? flag(c.code) : "";
+  $("#cname").textContent = c ? c.name : "Which country are you in?";
+  if (saved && c) {
+    $("#why").textContent = guessed?.country && guessed.country.code !== c.code ? `You picked it on this phone. Our guess is ${guessed.country.name}.` : "You picked it on this phone.";
+  } else if (c) {
+    $("#why").textContent = whyText(guessed);
+  } else {
+    $("#why").textContent = "There's no clue to go on yet (no time zone country, and the box hasn't been online). Pick the country below.";
+  }
+  const other = !saved && guessed?.other;
+  $("#otherBtn").hidden = !other;
+  if (other) $("#otherBtn").textContent = `I'm in ${guessed.other.name}`;
+  $("#resetBtn").hidden = !(saved && guessed?.country && guessed.country.code !== c?.code);
+  if (!c) openPicker();
+}
+
+function openPicker() {
+  const p = $("#picker");
+  if (!p.options.length) {
+    const checked = all.filter(c => c.checked), rest = all.filter(c => !c.checked);
+    p.innerHTML = `<option value="">Pick a country…</option><optgroup label="Checked pages">${checked.map(c => `<option value="${c.code}">${esc(c.name)}</option>`).join("")}</optgroup>
+      <optgroup label="Other countries">${rest.map(c => `<option value="${c.code}">${esc(c.name)}</option>`).join("")}</optgroup>`;
+  }
+  p.value = current?.code || "";
+  p.hidden = false;
+  $("#changeBtn").setAttribute("aria-expanded", "true");
+}
+
+function pick(code, save = true) {
+  const c = all.find(x => x.code === code);
+  if (!c) return;
+  if (save) localStorage.setItem(KEY, code);
+  current = c;
+  $("#picker").hidden = true;
+  $("#changeBtn").setAttribute("aria-expanded", "false");
+  renderWhere();
+  loadCountry(code);
+}
+
+async function loadCountry(code) {
+  data = await get(`api/country/${code}`);
+  if (data.code !== current?.code) return;
+  const known = data.checked;
+  $("#numbersSec").hidden = !known;
+  $("#unknownSec").hidden = known;
+  $("#phrasesSec").hidden = !known || !data.phrases.length;
+  $("#embSec").hidden = !known;
+  if (!known) {
+    $("#unknownText").innerHTML = `There's no checked page for ${esc(data.name)} yet, so no numbers are shown: a wrong number is worse than none. ` +
+      (EU.has(data.code) ? `${esc(data.name)} is in the EU, where <a href="tel:112"><b>112</b></a> works for any emergency. ` : "") +
+      `Ask at your hotel's reception, or anyone nearby.`;
+    $("#sources").innerHTML = "";
+    return;
+  }
+  const main = data.numbers.filter(n => n.main), more = data.numbers.filter(n => !n.main);
+  $("#calls").innerHTML = main.map(n => `<a class="call" href="${tel(n.number)}"><b>${esc(n.number)}</b><span>${esc(n.for)}</span></a>`).join("");
+  $("#more").innerHTML = more.map(n => `<li><a class="num" href="${n.text ? "sms:" + n.number.replace(/[^\d+]/g, "") : tel(n.number)}">${esc(n.number)}</a><span>${esc(n.for)}</span></li>`).join("");
+  $("#more").hidden = !more.length;
+  $("#notes").innerHTML = data.notes.map(t => `<p class="note">${esc(t)}</p>`).join("");
+  // phrases
+  lang = data.phrases[0]?.lang || null;
+  $("#langs").innerHTML = data.phrases.length > 1 ? data.phrases.map(p => `<button class="chip" type="button" data-lang="${p.lang}" aria-pressed="${p.lang === lang}">${esc(p.name)}</button>`).join("") : "";
+  renderPhrases();
+  // embassies
+  const emb = [["us", "For US citizens"], ["uk", "For British nationals"]].filter(([k]) => data.embassies[k]);
+  $("#embassies").innerHTML = emb.map(([k, who]) => {
+    const e = data.embassies[k];
+    const phone = p => p ? `<a href="${tel(p.split("(")[0])}">${esc(p)}</a>` : "";
+    const missing = !e.address && !e.phone && !e.emergency_phone ? `<p class="missing">Address and phone not checked yet: see the website when you're online.</p>` : !e.address ? `<p class="missing">Address not checked yet.</p>` : "";
+    return `<div class="emb"><div class="who">${who}</div><h3>${esc(e.name)}</h3>
+      ${e.address ? `<p>${esc(e.address)}</p>` : ""}
+      ${e.phone ? `<p>Phone: ${phone(e.phone)}</p>` : ""}
+      ${e.emergency_phone && e.emergency_phone !== e.phone ? `<p>Emergencies: ${phone(e.emergency_phone)}</p>` : e.emergency_phone ? `<p>Also for emergencies, at any hour.</p>` : ""}
+      ${missing}
+      ${k === "uk" ? `<p>FCDO, 24 hours: ${phone(data.fcdo.phone)}</p>` : ""}
+      ${e.url ? `<p><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Website</a> <span class="small">(needs the internet)</span></p>` : ""}</div>`;
+  }).join("");
+  // sources
+  $("#sources").innerHTML = `<p>${esc(data.name)}'s numbers and embassies were checked against official pages on ${esc(data.checked)}:</p>
+    <ul>${data.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join("")}</ul>
+    ${data.unchecked.length ? `<details><summary>Not checked yet (${data.unchecked.length})</summary><ul>${data.unchecked.map(u => `<li>${esc(u)}</li>`).join("")}</ul></details>` : ""}`;
+}
+
+function renderPhrases() {
+  const p = data.phrases.find(x => x.lang === lang);
+  if (!p) { $("#phrases").innerHTML = ""; return; }
+  $("#phrases").innerHTML = data.phrase_keys.map(k => `<li><button type="button" data-k="${k}"><span class="local" lang="${p.lang}">${esc(p[k])}</span><span class="en">${esc(data.english[k])}</span></button></li>`).join("");
+}
+
+$("#langs").addEventListener("click", e => {
+  const b = e.target.closest("[data-lang]"); if (!b) return;
+  lang = b.dataset.lang;
+  $("#langs").querySelectorAll("[data-lang]").forEach(x => x.setAttribute("aria-pressed", x.dataset.lang === lang));
+  renderPhrases();
+});
+let lastFocus = null;
+$("#phrases").addEventListener("click", e => {
+  const b = e.target.closest("[data-k]"); if (!b) return;
+  const p = data.phrases.find(x => x.lang === lang), k = b.dataset.k;
+  $("#showLocal").textContent = p[k]; $("#showLocal").lang = p.lang;
+  $("#showSay").textContent = p.say?.[k] || "";
+  $("#showEn").textContent = data.english[k];
+  lastFocus = b;
+  $("#show").classList.add("on");
+  $("#showClose").focus();
+});
+function closeShow() { $("#show").classList.remove("on"); lastFocus?.focus(); }
+$("#showClose").addEventListener("click", closeShow);
+$("#show").addEventListener("click", e => { if (e.target === $("#show")) closeShow(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#show").classList.contains("on")) closeShow(); });
+
+$("#changeBtn").addEventListener("click", () => $("#picker").hidden ? openPicker() : ($("#picker").hidden = true, $("#changeBtn").setAttribute("aria-expanded", "false")));
+$("#picker").addEventListener("change", e => e.target.value && pick(e.target.value));
+$("#otherBtn").addEventListener("click", () => pick(guessed.other.code));
+$("#resetBtn").addEventListener("click", () => { localStorage.removeItem(KEY); pick(guessed.country.code, false); });
+
+// ---------------- WikiMed ----------------
+async function loadTopics() {
+  try {
+    const t = await get("api/topics");
+    $("#topics").innerHTML = t.topics.map(x => `<a href="${esc(x.href)}">${esc(x.label)}</a>`).join("");
+    const d = t.download;
+    $("#libState").textContent = t.ready ? "" : d.state === "downloading" || d.state === "verifying" ? `WikiMed is downloading${d.percent != null ? ` (${Math.round(d.percent)}%)` : ""}. The numbers above work without it.`
+      : d.state === "waiting" ? "WikiMed will download the next time the box is online. The numbers above work without it." : "WikiMed isn't on this box. The numbers above work without it.";
+    if (!t.ready && (d.state === "downloading" || d.state === "verifying")) setTimeout(loadTopics, 10000);
+  } catch { $("#libState").textContent = "WikiMed isn't answering right now."; }
+}
+async function runSearch(q) {
+  const ol = $("#results");
+  if (!q.trim()) { ol.innerHTML = ""; return; }
+  ol.innerHTML = "<li class='small'>Searching…</li>";
+  try {
+    const { results } = await get(`api/search?q=${encodeURIComponent(q)}`);
+    ol.innerHTML = results.map(r => `<li><a href="z/${encodeURIComponent(r.zim)}/${r.path.split("/").map(encodeURIComponent).join("/")}">${esc(r.title)}</a><p>${r.snippet}</p></li>`).join("")
+      || `<li class="small">Nothing found for “${esc(q)}”.</li>`;
+  } catch (e) { ol.innerHTML = `<li class="small">${esc(e.message)}</li>`; }
+}
+$("#searchForm").addEventListener("submit", e => { e.preventDefault(); runSearch($("#q").value); history.replaceState(null, "", `?q=${encodeURIComponent($("#q").value)}#search`); });
+
+// ---------------- start ----------------
+(async () => {
+  loadTopics();
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) { $("#q").value = q; runSearch(q); }
+  let tz = "";
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
+  try {
+    [guessed, { countries: all }] = await Promise.all([get(`api/guess?tz=${encodeURIComponent(tz)}`), get("api/countries")]);
+  } catch (e) { $("#cname").textContent = "Can't reach First aid's server."; $("#why").textContent = e.message; return; }
+  const saved = localStorage.getItem(KEY);
+  const code = (saved && all.some(c => c.code === saved)) ? saved : guessed.country?.code;
+  current = all.find(c => c.code === code) || null;
+  renderWhere();
+  if (current) loadCountry(current.code);
+})();
+</script>
+</body>
+</html>

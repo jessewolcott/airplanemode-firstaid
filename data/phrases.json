@@ -1,0 +1,122 @@
+{
+ "_about": "Phrases to show someone or read out in an emergency. Machine-translated, NOT yet reviewed by a native speaker: the page says so. Fix a phrase when a native speaker corrects it. 'say' is a rough English-letters pronunciation where the script isn't Latin.",
+ "keys": ["help", "ambulance", "doctor", "hospital", "pharmacy", "emergency", "police"],
+ "en": {
+  "name": "English",
+  "help": "Help!",
+  "ambulance": "Please call an ambulance.",
+  "doctor": "I need a doctor.",
+  "hospital": "Where is the nearest hospital?",
+  "pharmacy": "Where is a pharmacy?",
+  "emergency": "It's an emergency.",
+  "police": "Please call the police."
+ },
+ "fr": {
+  "name": "French",
+  "help": "Au secours !",
+  "ambulance": "Appelez une ambulance, s'il vous plaît.",
+  "doctor": "J'ai besoin d'un médecin.",
+  "hospital": "Où est l'hôpital le plus proche ?",
+  "pharmacy": "Où y a-t-il une pharmacie ?",
+  "emergency": "C'est une urgence.",
+  "police": "Appelez la police, s'il vous plaît."
+ },
+ "de": {
+  "name": "German",
+  "help": "Hilfe!",
+  "ambulance": "Bitte rufen Sie einen Krankenwagen.",
+  "doctor": "Ich brauche einen Arzt.",
+  "hospital": "Wo ist das nächste Krankenhaus?",
+  "pharmacy": "Wo ist eine Apotheke?",
+  "emergency": "Es ist ein Notfall.",
+  "police": "Bitte rufen Sie die Polizei."
+ },
+ "it": {
+  "name": "Italian",
+  "help": "Aiuto!",
+  "ambulance": "Chiami un'ambulanza, per favore.",
+  "doctor": "Ho bisogno di un medico.",
+  "hospital": "Dov'è l'ospedale più vicino?",
+  "pharmacy": "Dov'è una farmacia?",
+  "emergency": "È un'emergenza.",
+  "police": "Chiami la polizia, per favore."
+ },
+ "es": {
+  "name": "Spanish",
+  "help": "¡Ayuda!",
+  "ambulance": "Llame a una ambulancia, por favor.",
+  "doctor": "Necesito un médico.",
+  "hospital": "¿Dónde está el hospital más cercano?",
+  "pharmacy": "¿Dónde hay una farmacia?",
+  "emergency": "Es una emergencia.",
+  "police": "Llame a la policía, por favor."
+ },
+ "pt": {
+  "name": "Portuguese",
+  "help": "Socorro!",
+  "ambulance": "Chame uma ambulância, por favor.",
+  "doctor": "Preciso de um médico.",
+  "hospital": "Onde fica o hospital mais próximo?",
+  "pharmacy": "Onde há uma farmácia?",
+  "emergency": "É uma emergência.",
+  "police": "Chame a polícia, por favor."
+ },
+ "nl": {
+  "name": "Dutch",
+  "help": "Help!",
+  "ambulance": "Bel alstublieft een ambulance.",
+  "doctor": "Ik heb een dokter nodig.",
+  "hospital": "Waar is het dichtstbijzijnde ziekenhuis?",
+  "pharmacy": "Waar is een apotheek?",
+  "emergency": "Het is een noodgeval.",
+  "police": "Bel alstublieft de politie."
+ },
+ "ja": {
+  "name": "Japanese",
+  "help": "助けて！",
+  "ambulance": "救急車を呼んでください。",
+  "doctor": "医者が必要です。",
+  "hospital": "一番近い病院はどこですか？",
+  "pharmacy": "薬局はどこですか？",
+  "emergency": "緊急です。",
+  "police": "警察を呼んでください。",
+  "say": {
+   "help": "Tasukete!",
+   "ambulance": "Kyūkyūsha o yonde kudasai.",
+   "doctor": "Isha ga hitsuyō desu.",
+   "hospital": "Ichiban chikai byōin wa doko desu ka?",
+   "pharmacy": "Yakkyoku wa doko desu ka?",
+   "emergency": "Kinkyū desu.",
+   "police": "Keisatsu o yonde kudasai."
+  }
+ },
+ "vi": {
+  "name": "Vietnamese",
+  "help": "Cứu tôi với!",
+  "ambulance": "Làm ơn gọi xe cấp cứu.",
+  "doctor": "Tôi cần bác sĩ.",
+  "hospital": "Bệnh viện gần nhất ở đâu?",
+  "pharmacy": "Nhà thuốc ở đâu?",
+  "emergency": "Đây là trường hợp khẩn cấp.",
+  "police": "Làm ơn gọi công an."
+ },
+ "th": {
+  "name": "Thai",
+  "help": "ช่วยด้วย!",
+  "ambulance": "ช่วยเรียกรถพยาบาลให้หน่อย",
+  "doctor": "ฉันต้องการพบแพทย์",
+  "hospital": "โรงพยาบาลที่ใกล้ที่สุดอยู่ที่ไหน",
+  "pharmacy": "ร้านขายยาอยู่ที่ไหน",
+  "emergency": "นี่เป็นเหตุฉุกเฉิน",
+  "police": "ช่วยเรียกตำรวจให้หน่อย",
+  "say": {
+   "help": "Chuay duay!",
+   "ambulance": "Chuay riak rot phayaban hai noi.",
+   "doctor": "Chan tongkan phop phaet.",
+   "hospital": "Rong phayaban thi klai thi sut yu thi nai?",
+   "pharmacy": "Ran khai ya yu thi nai?",
+   "emergency": "Ni pen het chukchoen.",
+   "police": "Chuay riak tamruat hai noi."
+  }
+ }
+}
