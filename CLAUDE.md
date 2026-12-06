@@ -35,5 +35,5 @@ In Git Bash, set `MSYS_NO_PATHCONV=1` for `docker run -v`.
 ## Releasing
 
 Push a `vX.Y.Z` tag. CI tests, then publishes `ghcr.io/jessewolcott/airplanemode-firstaid:X.Y.Z`
-(arm64 + amd64). **Ask Jesse before pushing a release tag.** Then bump the pin in the platform's
+(arm64 + amd64). **Ask Jesse before pushing a release tag.** Released: 0.1.0. Then bump the pin in the platform's
 `compose.yaml`. Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
