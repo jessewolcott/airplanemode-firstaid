@@ -4,6 +4,12 @@ Emergency numbers, embassies and phrases for the country you're in, plus **WikiM
 (Wikipedia's medical articles) to read offline. Part of
 [AirplaneMode](https://github.com/jessewolcott/airplanemode); platform decision 0030.
 
+<p align="center">
+  <img src="docs/screenshots/country.png" width="230" alt="Japan from the phone's time zone, with the box's guess one tap away; emergency numbers and phrases">
+</p>
+
+<sub>Screenshot from the laptop dev stack; not yet tested on real hardware.</sub>
+
 - **The right country, and why.** The page uses the phone's time zone (phones set it from the
   cell network when they land) and the country of the box's internet connection (the platform's
   `GET /api/where`). If they agree, it shows that country. If they disagree, the time zone wins
