@@ -374,14 +374,16 @@
      "main": true
     }
    ],
-   "notes": [],
+   "notes": [
+    "US: the embassy's number is answered 24 hours a day. In Bavaria call Munich (+49 89 2888-0); in Baden-Württemberg, Hesse, North Rhine-Westphalia, Rhineland-Palatinate and Saarland, Frankfurt (+49 69 7535-0)."
+   ],
    "embassies": {
     "us": {
-     "name": "U.S. Embassy Berlin",
-     "address": null,
-     "phone": null,
+     "name": "U.S. Embassy Berlin (consular section)",
+     "address": "Clayallee 170, 14195 Berlin",
+     "phone": "+49 30 8305-0",
      "emergency_phone": "+49 30 8305-0",
-     "url": "https://de.usembassy.gov/"
+     "url": "https://de.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy Berlin",
@@ -401,12 +403,11 @@
      "url": "https://www.gov.uk/world/organisations/british-embassy-berlin"
     },
     {
-     "title": "U.S. Mission Germany",
-     "url": "https://de.usembassy.gov/"
+     "title": "U.S. Mission Germany: Contact Us (read 2026-12-13)",
+     "url": "https://de.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US Embassy Berlin address: not confirmed on an official page yet.",
     "British embassy phone: GOV.UK lists none (it points to an online contact form)."
    ],
    "checked": "2026-12-05"
@@ -434,15 +435,16 @@
     }
    ],
    "notes": [
-    "GOV.UK lists 112 for police, 118 for an ambulance and 115 for fire."
+    "GOV.UK lists 112 for police, 118 for an ambulance and 115 for fire.",
+    "US: in Milan's district call +39 02 290351, in Naples' +39 081 583 8111 (also after hours)."
    ],
    "embassies": {
     "us": {
      "name": "U.S. Embassy Rome",
-     "address": null,
-     "phone": null,
+     "address": "Via Vittorio Veneto 121, 00187 Roma",
+     "phone": "+39 06 46741",
      "emergency_phone": "+39 06 46741",
-     "url": "https://it.usembassy.gov/"
+     "url": "https://it.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy Rome",
@@ -462,12 +464,11 @@
      "url": "https://www.gov.uk/world/organisations/british-embassy-rome"
     },
     {
-     "title": "U.S. Embassy & Consulates in Italy",
-     "url": "https://it.usembassy.gov/"
+     "title": "U.S. Mission Italy: Contact Us (read 2026-12-13)",
+     "url": "https://it.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US Embassy Rome address: not confirmed on an official page yet.",
     "British embassy phone: GOV.UK lists none (it points to an online contact form)."
    ],
    "checked": "2026-12-05"
@@ -538,10 +539,10 @@
    "embassies": {
     "us": {
      "name": "U.S. Embassy Lisbon",
-     "address": null,
-     "phone": null,
-     "emergency_phone": "+351 21 727 3300 (outside office hours also +351 21 094 2000)",
-     "url": "https://pt.usembassy.gov/"
+     "address": "Avenida das Forças Armadas, 1600-081 Lisboa",
+     "phone": "+351 21 727 3300",
+     "emergency_phone": "+351 21 727 3300 (or +1 202 919 5869)",
+     "url": "https://pt.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy Lisbon",
@@ -561,12 +562,11 @@
      "url": "https://www.gov.uk/world/organisations/british-embassy-lisbon"
     },
     {
-     "title": "U.S. Embassy & Consulate in Portugal",
-     "url": "https://pt.usembassy.gov/"
+     "title": "U.S. Mission Portugal: Contact Us (read 2026-12-13)",
+     "url": "https://pt.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US Embassy Lisbon address: not confirmed on an official page yet.",
     "British embassy phone: GOV.UK lists none (it points to an online contact form)."
    ],
    "checked": "2026-12-05"
@@ -588,14 +588,16 @@
      "for": "Police, not an emergency"
     }
    ],
-   "notes": [],
+   "notes": [
+    "US: the embassy in The Hague is closed to the public; all consular services are at the consulate in Amsterdam."
+   ],
    "embassies": {
     "us": {
-     "name": "U.S. Embassy The Hague",
-     "address": null,
+     "name": "U.S. Consulate Amsterdam (all consular services)",
+     "address": "Museumplein 19, 1071 DJ Amsterdam",
      "phone": null,
-     "emergency_phone": null,
-     "url": "https://nl.usembassy.gov/"
+     "emergency_phone": "+31 70 310 2209 (press 3; or +1 301 985 8808)",
+     "url": "https://nl.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy The Hague",
@@ -617,11 +619,15 @@
     {
      "title": "Politie (Dutch police): Contact",
      "url": "https://www.politie.nl/en/contact"
+    },
+    {
+     "title": "U.S. Mission Netherlands: Contact Us (read 2026-12-13)",
+     "url": "https://nl.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
-    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+    "British embassy phone: GOV.UK lists none (it points to an online contact form).",
+    "US consulate Amsterdam: its number is for emergencies only; the page lists no general phone (questions go to its online navigator)."
    ],
    "checked": "2026-12-05"
   },
@@ -643,14 +649,16 @@
      "main": true
     }
    ],
-   "notes": [],
+   "notes": [
+    "US: after hours the embassy's number puts you through to the duty officer. Sapporo, Nagoya, Osaka, Fukuoka and Naha have their own consulates for their areas."
+   ],
    "embassies": {
     "us": {
      "name": "U.S. Embassy Tokyo",
-     "address": null,
-     "phone": null,
-     "emergency_phone": null,
-     "url": "https://jp.usembassy.gov/"
+     "address": "1-10-5 Akasaka, Minato-ku, Tokyo 107-8420",
+     "phone": "+81 3 3224-5000",
+     "emergency_phone": "+81 3 3224-5000",
+     "url": "https://jp.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy Tokyo",
@@ -668,10 +676,13 @@
     {
      "title": "GOV.UK British Embassy Tokyo",
      "url": "https://www.gov.uk/world/organisations/british-embassy-tokyo"
+    },
+    {
+     "title": "U.S. Mission Japan: Contact Us (read 2026-12-13)",
+     "url": "https://jp.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
     "British embassy phone: GOV.UK lists none (it points to an online contact form)."
    ],
    "checked": "2026-12-05"
@@ -703,15 +714,16 @@
     }
    ],
    "notes": [
-    "GOV.UK says these numbers are answered in Vietnamese only: ask someone nearby to call, or show them the phrases below."
+    "GOV.UK says these numbers are answered in Vietnamese only: ask someone nearby to call, or show them the phrases below.",
+    "US: south of and including Hue, call the Consulate General in Ho Chi Minh City: +84 28 3520-4200 or +84 28 3520-4600."
    ],
    "embassies": {
     "us": {
      "name": "U.S. Embassy Hanoi",
-     "address": null,
-     "phone": null,
-     "emergency_phone": null,
-     "url": "https://vn.usembassy.gov/"
+     "address": "7 Lang Ha Street, Hanoi",
+     "phone": "+84 24 3850-5000",
+     "emergency_phone": "+84 24 3850-5000",
+     "url": "https://vn.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy Hanoi",
@@ -729,10 +741,13 @@
     {
      "title": "GOV.UK British Embassy Hanoi",
      "url": "https://www.gov.uk/world/organisations/british-embassy-hanoi"
+    },
+    {
+     "title": "U.S. Mission Vietnam: Contact Us (read 2026-12-13)",
+     "url": "https://vn.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
     "British embassy phone: GOV.UK lists none (it points to an online contact form)."
    ],
    "checked": "2026-12-05"
@@ -767,14 +782,16 @@
      "for": "Ambulance and rescue"
     }
    ],
-   "notes": [],
+   "notes": [
+    "US: Chiang Mai has a consulate general: +66 53 237-300."
+   ],
    "embassies": {
     "us": {
      "name": "U.S. Embassy Bangkok",
-     "address": null,
-     "phone": null,
-     "emergency_phone": null,
-     "url": "https://th.usembassy.gov/"
+     "address": "95 Wireless Road, Bangkok 10330",
+     "phone": "+66 2 205-4000",
+     "emergency_phone": "+66 2 205-4000",
+     "url": "https://th.usembassy.gov/contact/"
     },
     "uk": {
      "name": "British Embassy Bangkok",
@@ -792,12 +809,16 @@
     {
      "title": "GOV.UK British Embassy Bangkok",
      "url": "https://www.gov.uk/world/organisations/british-embassy-bangkok"
+    },
+    {
+     "title": "U.S. Mission Thailand: Contact Us (read 2026-12-13)",
+     "url": "https://th.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
     "British embassy phone: GOV.UK lists none (it points to an online contact form).",
-    "GOV.UK's pages differ a little: the Getting help page also calls 191 'ambulance, fire, police'; the embassy page lists 1554 for ambulance and rescue."
+    "GOV.UK's pages differ a little: the Getting help page also calls 191 'ambulance, fire, police'; the embassy page lists 1554 for ambulance and rescue.",
+    "US Embassy Bangkok: the Contact page gives its number for emergencies (or +1 202 640 2632 from the US) but doesn't say it's answered at all hours."
    ],
    "checked": "2026-12-05"
   },
@@ -822,14 +843,16 @@
      "for": "TTY only (hearing or speech impairment): not a text-message service"
     }
    ],
-   "notes": [],
+   "notes": [
+    "US: the embassy in Canberra offers no consular services; urgent help for US citizens comes from the consulate for your state."
+   ],
    "embassies": {
     "us": {
      "name": "U.S. Embassy Canberra",
-     "address": null,
-     "phone": null,
-     "emergency_phone": null,
-     "url": "https://au.usembassy.gov/"
+     "address": "Moonah Place, Yarralumla, ACT 2600",
+     "phone": "+61 2 6214-5600",
+     "emergency_phone": "+61 2 8219-2100 (Consulate Sydney: NSW, QLD, ACT; VIC, SA, NT, TAS: +61 3 9526-5900; WA: +61 8 6144-5100)",
+     "url": "https://au.usembassy.gov/u-s-embassy-canberra/"
     },
     "uk": {
      "name": "British High Commission Canberra",
@@ -851,11 +874,19 @@
     {
      "title": "Queensland Government: Triple Zero (000)",
      "url": "https://www.qld.gov.au/emergency/emergencies-services/assistance/triple-000"
+    },
+    {
+     "title": "U.S. Embassy Canberra (read 2026-12-13)",
+     "url": "https://au.usembassy.gov/u-s-embassy-canberra/"
+    },
+    {
+     "title": "U.S. Mission Australia: Contact us (read 2026-12-13)",
+     "url": "https://au.usembassy.gov/contact/"
     }
    ],
    "unchecked": [
-    "US embassy address and phones: the embassy's site refuses automated requests, so they aren't filled in yet. Copy them from its Contact page by hand.",
-    "British embassy phone: GOV.UK lists none (it points to an online contact form)."
+    "British embassy phone: GOV.UK lists none (it points to an online contact form).",
+    "US consulates: the page says they're closed at weekends and on holidays and lists no after-hours number."
    ],
    "checked": "2026-12-05"
   }

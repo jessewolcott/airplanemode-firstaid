@@ -22,6 +22,8 @@ In Git Bash, set `MSYS_NO_PATHCONV=1` for `docker run -v`.
   that country's `sources`, read on its `checked` date. What couldn't be confirmed is `null`
   and listed in `unchecked` (a test enforces it). A country without a checked page shows no
   numbers (except the EU's 112, which EU law guarantees).
+- The US embassy sites (`xx.usembassy.gov`) refuse plain HTTP fetches: read them in a real
+  browser (the Playwright MCP tools) and record the read date in the source's title.
 - **The country guess is explained, never silent** (`guess()` in `app.py`): both agree, then time
   zone, then IP. The page always shows the reason; a hand-picked country is kept in
   `localStorage` (`firstaid.country`).

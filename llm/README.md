@@ -51,9 +51,11 @@ themselves), `sources`, `checked`, `unchecked`.
 Rules: values only from the official pages in `sources`, read on `checked`. Anything not
 confirmed is null and listed in `unchecked` (the test fails otherwise). The page says *not
 checked yet* for missing embassy fields and lists `unchecked` under the sources. The US embassy
-sites and travel.state.gov refused automated requests when the data was collected (2026-12-05),
-so most US embassy addresses and phones are still null: copy them by hand from each embassy's
-Contact page. GOV.UK's embassy pages list no phone numbers any more, only a contact form.
+sites refuse plain HTTP fetches; the US entries for DE, IT, PT, NL, JP, VN, TH and AU were read
+in a real browser (Playwright) on 2026-12-13 from each mission's Contact page (the date is in the
+source's title; `checked` stays the date of the rest). Where consular services sit elsewhere
+(Amsterdam, not The Hague; Australia's consulates by state), the entry says so. GOV.UK's
+embassy pages list no phone numbers any more, only a contact form.
 
 A country without an entry gets no numbers, only "ask at reception", plus 112 for EU members
 (EU law). `GET api/country/<code>` returns `{code, name, checked: false, fcdo}` for those.
